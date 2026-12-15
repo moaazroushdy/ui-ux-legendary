@@ -44,3 +44,9 @@ This repo distills the **top 10 GitHub UI/UX repos** (stars/licenses verified 20
 No design system guarantees awards or conversion. Stars/prices change — re-verify. Unlicensed sources were studied for essence only, never copied. Marketing plan: [marketing/LAUNCH.md](marketing/LAUNCH.md) (built with the ads-legendary system, no fake proof).
 
 MIT — star it if it saves you one redesign ⭐
+
+## Agent system layer (ECC / Superpowers / Spec Kit essence)
+- [design-decision-council](skills/design-decision-council/SKILL.md) — multi-agent propose/analyze/critique
+- [ripple-dependency-analysis](skills/ripple-dependency-analysis/SKILL.md) — blast radius before code
+- [spec-driven-design](skills/spec-driven-design/SKILL.md) — constitution to converge
+- [Agent systems essence](research/AGENT-SYSTEMS-ESSENCE.md)
