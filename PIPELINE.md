@@ -5,3 +5,6 @@ AI builders enter at step 4-5 with spec prompts (prompts/), never step 1-3 skipp
 
 ## Gate 0 — Ripple + council (before building)
 Any change touching shared components/tokens or 3+ files: run [ripple-design-council](skills/ripple-design-council/SKILL.md) — ripple report, placement decision, risk score. Risk ≥7 needs proposer/critic/decider council sign-off before code.
+
+## Agent gates
+Spec -> design council critique -> ripple report -> build -> spec-converge drift check.
