@@ -3,7 +3,7 @@
 ![Hero](assets/hero.png)
 
 **Your AI site looks like everyone else's because the prompt had adjectives, not values.**
-This repo distills the **top 10 GitHub UI/UX repos** (stars/licenses verified 2026-12-15) and the **top 10 prompt/template sites** into **10 skills**, a pipeline, spec prompts, and QC gates — with Arabic RTL as a first-class gate.
+This repo distills the **top 10 GitHub UI/UX repos** (stars/licenses verified 2026-12-15) and the **top 10 prompt/template sites** into **11 skills**, a pipeline, spec prompts, and QC gates — with Arabic RTL as a first-class gate.
 
 ![Skill map](assets/skill-map.png)
 
@@ -15,7 +15,7 @@ This repo distills the **top 10 GitHub UI/UX repos** (stars/licenses verified 20
 | Happy-state screenshots | Every state: loading/empty/error/success |
 | RTL added at the end | RTL + accessibility as gates from brief |
 
-## The 10 skills
+## The 11 skills
 1. [design-direction](skills/design-direction/SKILL.md) — concept, persona, signature moment
 2. [typography-system](skills/typography-system/SKILL.md) — fluid scale, Arabic pairing
 3. [color-and-tokens](skills/color-and-tokens/SKILL.md) — role palette, contrast floors
@@ -26,10 +26,12 @@ This repo distills the **top 10 GitHub UI/UX repos** (stars/licenses verified 20
 8. [accessibility-and-rtl](skills/accessibility-and-rtl/SKILL.md) — WCAG AA + Arabic RTL
 9. [ai-prompt-to-site](skills/ai-prompt-to-site/SKILL.md) — spec prompts for v0/Lovable/Bolt/Framer
 10. [design-qc-gates](skills/design-qc-gates/SKILL.md) — mobile/desktop/console/contrast gates
+11. [ripple-design-council](skills/ripple-design-council/SKILL.md) — ripple dependency/blast-radius analysis + proposer/critic/decider council before code
 
 ## Research (essence, own words, attributed)
 - [Top 10 GitHub repos](research/TOP10-GITHUB-REPOS.md) — shadcn/ui 130k★, Ant Design 100k★, MUI 99k★, Tailwind 99k★, Storybook 91k★, Penpot 63k★, Motion 36k★, Lucide 26k★, Magic UI 24k★, Radix 19k★
 - [Top 10 prompt/template sites](research/TOP10-PROMPT-TEMPLATE-SITES.md) — v0, Lovable, Bolt, Framer, Webflow, 21st.dev, Magic UI, Aceternity, Figma Kits, MotionSites
+- [Agent design systems](research/AGENT-DESIGN-SYSTEMS.md) — ECC, Superpowers, Spec Kit, ripple analysis essence
 - [Design systems essence](research/DESIGN-SYSTEMS-ESSENCE.md) · [Award-level essence](research/AWWWARDS-ESSENCE.md)
 
 ## Quickstart (60 seconds)
