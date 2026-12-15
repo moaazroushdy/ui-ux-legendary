@@ -1,0 +1,44 @@
+# UI/UX Legendary — Values, Not Adjectives
+
+![Hero](assets/hero.png)
+
+**Your AI site looks like everyone else's because the prompt had adjectives, not values.**
+This repo distills the **top 10 GitHub UI/UX repos** (stars/licenses verified 2026-12-15) and the **top 10 prompt/template sites** into **10 skills**, a pipeline, spec prompts, and QC gates — with Arabic RTL as a first-class gate.
+
+![Skill map](assets/skill-map.png)
+
+## Before / After
+| Before (template-look) | After (this system) |
+|---|---|
+| "make it modern and clean" | Hex + font names + spacing scale + motion timing |
+| 6 effects competing | One signature moment, rest quiet |
+| Happy-state screenshots | Every state: loading/empty/error/success |
+| RTL added at the end | RTL + accessibility as gates from brief |
+
+## The 10 skills
+1. [design-direction](skills/design-direction/SKILL.md) — concept, persona, signature moment
+2. [typography-system](skills/typography-system/SKILL.md) — fluid scale, Arabic pairing
+3. [color-and-tokens](skills/color-and-tokens/SKILL.md) — role palette, contrast floors
+4. [layout-grid-spacing](skills/layout-grid-spacing/SKILL.md) — grid, rhythm, density
+5. [components-and-states](skills/components-and-states/SKILL.md) — copy-and-own, headless a11y
+6. [motion-and-interaction](skills/motion-and-interaction/SKILL.md) — one motion verb, springs
+7. [ux-flows-and-forms](skills/ux-flows-and-forms/SKILL.md) — one action per screen
+8. [accessibility-and-rtl](skills/accessibility-and-rtl/SKILL.md) — WCAG AA + Arabic RTL
+9. [ai-prompt-to-site](skills/ai-prompt-to-site/SKILL.md) — spec prompts for v0/Lovable/Bolt/Framer
+10. [design-qc-gates](skills/design-qc-gates/SKILL.md) — mobile/desktop/console/contrast gates
+
+## Research (essence, own words, attributed)
+- [Top 10 GitHub repos](research/TOP10-GITHUB-REPOS.md) — shadcn/ui 130k★, Ant Design 100k★, MUI 99k★, Tailwind 99k★, Storybook 91k★, Penpot 63k★, Motion 36k★, Lucide 26k★, Magic UI 24k★, Radix 19k★
+- [Top 10 prompt/template sites](research/TOP10-PROMPT-TEMPLATE-SITES.md) — v0, Lovable, Bolt, Framer, Webflow, 21st.dev, Magic UI, Aceternity, Figma Kits, MotionSites
+- [Design systems essence](research/DESIGN-SYSTEMS-ESSENCE.md) · [Award-level essence](research/AWWWARDS-ESSENCE.md)
+
+## Quickstart (60 seconds)
+1. Copy [prompts/MASTER-PROMPT.md](prompts/MASTER-PROMPT.md), fill values not adjectives.
+2. Fill [templates/DESIGN.md](templates/DESIGN.md) before building.
+3. Build section by section; run [PIPELINE.md](PIPELINE.md) QC gates before shipping.
+4. See [examples/demo.html](examples/demo.html) for the system applied.
+
+## Honest limits
+No design system guarantees awards or conversion. Stars/prices change — re-verify. Unlicensed sources were studied for essence only, never copied. Marketing plan: [marketing/LAUNCH.md](marketing/LAUNCH.md) (built with the ads-legendary system, no fake proof).
+
+MIT — star it if it saves you one redesign ⭐
