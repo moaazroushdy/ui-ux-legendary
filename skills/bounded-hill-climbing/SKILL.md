@@ -211,6 +211,49 @@ pools, and validation-gated skill optimisation. See the repo research ledger for
 source-by-source attribution, licenses, adopted/rejected essence, and depth.
 Popularity (stars/installs) is screening evidence, not proof of quality.
 
+## Research-hardened mechanics
+
+- **Climb card first:** goal verbatim, artifact/editable scope, frozen check/rubric,
+  baseline, target, ceiling/floor estimate, noise plan, holdout, locked paths,
+  budget arithmetic (candidates × cases × judge/eval calls × cost/time), stop rules.
+- **Validate the evaluator:** it can fail, can see a win, is steady, catches a manual
+  cheat attempt, and is fast enough. Evaluator returns **score + addressed feedback**;
+  scalar decides, feedback proposes the next lever.
+- **Cascade screening:** smoke/cheap proof → finalist evidence → full artifact.
+  Tournament before expensive spend; render/build only the beam winner where feasible.
+- **Pairwise decides, pointwise learns:** blind A/B in both orders for subjective
+  finalists; keep only consistent verdicts. Anchored axis scores calibrate, they do
+  not inflate rank.
+- **Noise is measured:** double-baseline or repeated/interleaved controls where the
+  evaluator is stochastic. Repeat surprising wins; discount winner's-curse when
+  selecting the maximum of many candidates. Tie = revert, unless simplicity wins.
+- **Crash/incomplete is a status**, never silently a loss or a keep. Failures consume
+  budget but do not count as plateau evidence.
+- **Skill optimisation:** harvest real task failures, propose bounded edit patches,
+  protect hard gates/owner rules from loop edits, gate on held-out tasks, ledger
+  rejected edits, and stage adoption. Nothing live auto-changes without the gate.
+- **Calibration ledger:** predicted vs realised outcome per artifact; if proxy score
+  rises while real outcome stays flat, stop, repair/relock evaluator, and re-baseline.
+
+## Viral Front Gate artifact and weights
+
+One V0 artifact per video/campaign/talk; empty field = fail:
+`seed_viewer`, `demand_evidence`, `one_promise`, `packaging_candidates`,
+`opening`, `hook`, `retention_architecture`, `share_save_comment`, `emotion_arc`,
+`score`, `tournament_log`, `hard_gate_verdicts`. Signed V0 is frozen; changes are a
+new version. Pre-publish score: ≥75 publish-eligible, 60–74 fix one named variable
+and re-score once, <60 reject/redesign; probability interval capped at 35%.
+
+Default objective weights, frozen per repo/artifact:
+- Shorts/Closa: stop/VVSA 25, completion/APV 30, promise-payoff 15,
+  share/save/comment 20, craft/beauty 10.
+- Ads: thumbstop/hold 20, message/offer clarity 25, proof/trust 20,
+  CTA/lead intent 25, shareability 10.
+- Explainer/presentation: restate-the-idea 30, retention 25, opening stake 15,
+  share/save 15, craft/accessibility 15.
+- Documentary/animation/kids: story pull/completion 35, emotion 20, opening 15,
+  share/save 15, craft/safety 15.
+
 ## Repo adapter — ui-ux-legendary
 
 - **Domain:** ui
